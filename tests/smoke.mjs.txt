@@ -1,0 +1,40 @@
+// Smoke test: node tests/smoke.mjs  (needs a static server on :8080, e.g. python3 -m http.server 8080)
+import { createRequire } from 'module';
+const { chromium, devices } = createRequire(import.meta.url)('playwright');
+import assert from 'assert';
+const URL = 'http://localhost:8080/';
+const b = await chromium.launch();
+const errors = [];
+const ctx = await b.newContext({ ...devices['iPhone 13'], serviceWorkers: 'allow' });
+const p = await ctx.newPage();
+p.on('pageerror', e => errors.push(String(e))); p.on('console', m => m.type() === 'error' && errors.push(m.text()));
+await p.goto(URL); await p.waitForSelector('.card');
+assert.equal(await p.locator('#homeContent .card').count(), 2, 'two topics');
+assert.equal(await p.locator('.progress').count(), 0, 'progress off by default');
+// search
+await p.fill('#q', 'consent'); assert(await p.locator('#results .card').count() >= 2, 'search hits');
+await p.fill('#q', ''); 
+// section + glossary + recent
+await p.goto(URL + '#/s/american-dream/origins'); await p.click('.term'); assert(await p.locator('#sheet:not([hidden])').count(), 'glossary sheet');
+await p.click('#sheet .btn'); await p.goto(URL + '#/s/american-dream/open-questions');
+assert(await p.locator('.src-open').count(), '[Source open] shown');
+await p.goto(URL + '#/'); assert.equal(await p.locator('#homeContent .card').count() >= 4, true, 'recent list rendered');
+// progress flag
+await p.goto(URL + '#/settings'); await p.check('#prog'); await p.goto(URL + '#/'); assert(await p.locator('.progress').count(), 'progress on');
+// theme toggle
+await p.click('#themeToggle'); const th = await p.evaluate(() => document.documentElement.dataset.theme); assert(['dark', 'light'].includes(th));
+// timeline portrait vs landscape
+await p.goto(URL + '#/timeline'); assert(await p.locator('.tl-port').isVisible() && !(await p.locator('.tl-land').isVisible()), 'portrait list');
+await p.setViewportSize({ width: 844, height: 390 }); assert(await p.locator('.tl-land').isVisible() && !(await p.locator('.tl-port').isVisible()), 'landscape band');
+await p.screenshot({ path: process.env.SHOTS + '/land.png' });
+await p.setViewportSize({ width: 390, height: 844 });
+// debate variants
+await p.goto(URL + '#/settings'); await p.check('input[value=page]'); await p.goto(URL + '#/timeline');
+assert.equal(await p.locator('#dbSel').count(), 0, 'variant B has no dropdown');
+await p.screenshot({ path: process.env.SHOTS + '/port.png' });
+// installability + offline
+const man = await (await p.request.get(URL + 'manifest.json')).json(); assert.equal(man.display, 'standalone');
+await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForTimeout(500);
+await ctx.setOffline(true); await p.goto(URL); await p.waitForSelector('.card'); assert.equal(await p.locator('#homeContent .card').count() >= 2, true, 'offline start');
+assert.deepEqual(errors.filter(e => !/Failed to load resource|net::ERR/.test(e)), [], 'no console errors');
+console.log('ALL OK'); await b.close();

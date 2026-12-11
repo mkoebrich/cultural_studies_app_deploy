@@ -1,0 +1,31 @@
+{
+  "_readme": "Template. Copy the entries into topics.json, debates.json and eras.json. Not loaded by the app. Missing source fields render as [Source open]. Mark unverifiable points with [open].",
+  "topic": {
+    "id": "kebab-case-id",
+    "title": "Topic title",
+    "era": { "label": "1900 to present", "start": 1900, "end": 2026 },
+    "keyTerms": ["term"],
+    "debateIds": ["debate-id"],
+    "sections": [
+      {
+        "id": "section-id",
+        "title": "Section title",
+        "keyStatement": "One highlighted sentence.",
+        "body": ["Short paragraph in your own words."],
+        "glossary": [{ "term": "term", "definition": "Definition in your own words." }],
+        "sources": [{ "author": "Author", "title": "Title", "year": "2000", "pages": "12-14", "url": "https://example.org", "retrieved": "2026-01-01" }]
+      }
+    ]
+  },
+  "debate": {
+    "id": "debate-id",
+    "title": "Debate title",
+    "status": "book",
+    "date": "2000",
+    "summary": "Short summary.",
+    "sources": [{ "author": "Author", "title": "Title", "year": "2000", "url": "https://example.org", "retrieved": "2026-01-01" }],
+    "era": { "start": 1990, "end": 2026 },
+    "topicIds": ["kebab-case-id"]
+  },
+  "era": { "id": "era-id", "label": "Era label", "start": 1900, "end": 1950 }
+}

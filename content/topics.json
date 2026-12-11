@@ -1,0 +1,307 @@
+[
+  {
+    "id": "american-dream",
+    "title": "The American Dream",
+    "era": {
+      "label": "1895 to present",
+      "start": 1895,
+      "end": 2026
+    },
+    "keyTerms": [
+      "American Dream",
+      "self-realization",
+      "materialism",
+      "cruel optimism",
+      "self-made man"
+    ],
+    "debateIds": [
+      "dream-spiritual-or-material"
+    ],
+    "sections": [
+      {
+        "id": "origins",
+        "title": "Where the phrase comes from",
+        "keyStatement": "James Truslow Adams made the phrase famous in 1931, but it was already in print decades earlier.",
+        "body": [
+          "The standard credit for the phrase goes to the historian James Truslow Adams and his 1931 book The Epic of America.",
+          "Heike Paul stresses that it became a catchword only with that book. This matters for literary readings: F. Scott Fitzgerald's The Great Gatsby (1925) is often read as a novel about the American dream, yet it appeared years before Adams made the phrase famous.",
+          "Some reference works say Adams popularized the phrase rather than invented it. Sarah Churchwell found printed uses as early as 1895, according to Britannica."
+        ],
+        "glossary": [
+          {
+            "term": "American Dream",
+            "definition": "Shorthand for the belief that life in the United States can offer people a chance at a better and fuller life."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 384"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Who first coined the term \"American Dream\"?",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/Who-first-coined-the-term-American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "American Dream (facts page)",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/facts/American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Oxford Reference",
+            "title": "American Dream",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110819083132526",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "adams-meaning",
+        "title": "What Adams meant",
+        "keyStatement": "For Adams the dream was about becoming the fullest person you can be, not about getting rich.",
+        "body": [
+          "Adams described a country where life is meant to be more rewarding for every person, with opportunity depending on ability or achievement.",
+          "He said it was not merely a dream of cars and high wages. It was about each person developing their abilities to the full and being recognized for who they are, whatever their birth or position.",
+          "Britannica adds that he warned against unchecked capitalism and a fixation on possessions."
+        ],
+        "glossary": [
+          {
+            "term": "materialism",
+            "definition": "Treating the acquisition of possessions and wealth as the main goal of life."
+          },
+          {
+            "term": "self-realization",
+            "definition": "Developing one's own abilities as fully as possible."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 422 (study question 10, which reproduces Adams 1931: 317)"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "American Dream",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "James Truslow Adams",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/biography/James-Truslow-Adams",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "critique",
+        "title": "The dream under critique",
+        "keyStatement": "Critics read the dream as a success ideology that can hide structural inequality.",
+        "body": [
+          "Paul follows the self-made man, the figure closest to the dream, through works that question it. Arthur Miller's Death of a Salesman (1949) shows a man whose attempts at self-making fail in a culture of mass production and consumption.",
+          "Lauren Berlant calls the promise of success and upward mobility \"cruel optimism\": alluring, yet out of reach for most people.",
+          "Paul also reads the film The Pursuit of Happyness (2006) as celebrating individual effort and treating one exceptional rise as if it were the rule, without engaging social obstacles."
+        ],
+        "glossary": [
+          {
+            "term": "cruel optimism",
+            "definition": "Berlant's term for attachment to a hopeful ideal, such as upward mobility, that is attractive yet unattainable for most people."
+          },
+          {
+            "term": "self-made man",
+            "definition": "A figure who rises through his own effort; a central story of the American success myth."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "pp. 384-385"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 395"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 403"
+          }
+        ]
+      },
+      {
+        "id": "open-questions",
+        "title": "What is still open",
+        "keyStatement": "Whether lived reality matches the dream is a separate, empirical question.",
+        "body": [
+          "Claims about social mobility today need data from economic and sociological research. No vetted source has been added for them yet. [open]"
+        ],
+        "glossary": [],
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "cultural-hegemony",
+    "title": "Cultural Hegemony (Gramsci)",
+    "era": {
+      "label": "1929 to present",
+      "start": 1929,
+      "end": 2026
+    },
+    "keyTerms": [
+      "hegemony",
+      "egemonia",
+      "common sense",
+      "consent",
+      "master-narrative"
+    ],
+    "debateIds": [
+      "hegemony-consent-force"
+    ],
+    "sections": [
+      {
+        "id": "concept",
+        "title": "Hegemony as leadership and domination",
+        "keyStatement": "Gramsci used the Italian word egemonia for rule that works through leadership as well as domination.",
+        "body": [
+          "Hegemony is the central concept of the Prison Notebooks, which Gramsci wrote while held in prison under Mussolini's regime.",
+          "The Italian term carries two senses at once: leading and dominating. Gramsci used it for a process of \"intellectual and moral leadership\" through which a ruling class secures its place across society."
+        ],
+        "glossary": [
+          {
+            "term": "egemonia",
+            "definition": "Gramsci's Italian word for hegemony, which means both leadership and domination."
+          },
+          {
+            "term": "Prison Notebooks",
+            "definition": "Gramsci's notebooks, written in prison, in which he develops the idea of hegemony."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Stanford Encyclopedia of Philosophy",
+            "title": "Antonio Gramsci",
+            "year": "2025",
+            "pages": "entry text, Spring 2025 edition",
+            "url": "https://plato.stanford.edu/entries/gramsci/",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "consent",
+        "title": "Consent before force",
+        "keyStatement": "In advanced capitalist societies, Gramsci argued, rule rests mainly on consent, with force kept in reserve.",
+        "body": [
+          "On this reading, class rule in advanced capitalist societies lasts mostly because people go along with it, not because they are compelled.",
+          "Force does not vanish. It stays available as a backstop."
+        ],
+        "glossary": [
+          {
+            "term": "consent",
+            "definition": "Willing acceptance of an existing order, as opposed to being compelled to obey."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Hegemony",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/hegemony",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "common-sense",
+        "title": "Common sense and the status quo",
+        "keyStatement": "Ideas that serve the powerful can start to feel like plain common sense.",
+        "body": [
+          "Britannica reads the Notebooks as an analysis of how capitalist ideas come to be accepted as common sense, which keeps the existing order in place.",
+          "Oxford Reference adds that education and other cultural channels help produce working-class consent to the dominant ideology."
+        ],
+        "glossary": [
+          {
+            "term": "common sense",
+            "definition": "In Gramsci's analysis, widely shared assumptions that feel natural and thereby protect the status quo."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Prison Notebooks",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/Prison-Notebooks",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Oxford Reference",
+            "title": "Gramsci, Antonio",
+            "year": "n.d.",
+            "pages": "entry e-717",
+            "url": "https://www.oxfordreference.com/display/10.1093/acref/9780195123715.001.0001/acref-9780195123715-e-717",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "american-studies",
+        "title": "Hegemony in American Studies",
+        "keyStatement": "Campbell and Kean use hegemony to explain how power works in a culture that sees itself as free.",
+        "body": [
+          "Campbell and Kean describe hegemony as a dominant class leading a society by shaping its values and ideas, so that other classes appear to back them.",
+          "Opposition is not simply silenced. It is absorbed and given a defined place inside the dominant story, a master-narrative that selects some perspectives and leaves others out.",
+          "Paul shows the pattern in American Studies itself: in the early Cold War era, American exceptionalism worked as a hegemonic construct. Later scholarship challenged it by recovering perspectives the national story had excluded."
+        ],
+        "glossary": [
+          {
+            "term": "master-narrative",
+            "definition": "The grand story a dominant group tells to justify its actions, built by selecting some perspectives and excluding others."
+          },
+          {
+            "term": "counter-hegemonic",
+            "definition": "Challenging a dominant order of ideas, for example by bringing back excluded voices."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture",
+            "year": "1997",
+            "pages": "p. 14"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "pp. 17, 21"
+          }
+        ]
+      }
+    ]
+  }
+]
