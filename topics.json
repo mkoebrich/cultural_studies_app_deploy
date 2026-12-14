@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "american-dream",
+    "title": "The American Dream",
+    "era": {
+      "label": "1895 to present",
+      "start": 1895,
+      "end": 2026
+    },
+    "keyTerms": [
+      "American Dream",
+      "self-realization",
+      "materialism",
+      "cruel optimism",
+      "self-made man"
+    ],
+    "debateIds": [
+      "dream-spiritual-or-material"
+    ],
+    "sections": [
+      {
+        "id": "origins",
+        "title": "Where the phrase comes from",
+        "keyStatement": "James Truslow Adams made the phrase famous in 1931, but it was already in print decades earlier.",
+        "body": [
+          "The standard credit for the phrase goes to the historian James Truslow Adams and his 1931 book The Epic of America.",
+          "Heike Paul stresses that it became a catchword only with that book. This matters for literary readings: F. Scott Fitzgerald's The Great Gatsby (1925) is often read as a novel about the American dream, yet it appeared years before Adams made the phrase famous.",
+          "Some reference works say Adams popularized the phrase rather than invented it. Sarah Churchwell found printed uses as early as 1895, according to Britannica."
+        ],
+        "glossary": [
+          {
+            "term": "American Dream",
+            "definition": "Shorthand for the belief that life in the United States can offer people a chance at a better and fuller life."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 384"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Who first coined the term \"American Dream\"?",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/Who-first-coined-the-term-American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "American Dream (facts page)",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/facts/American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Oxford Reference",
+            "title": "American Dream",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110819083132526",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "adams-meaning",
+        "title": "What Adams meant",
+        "keyStatement": "For Adams the dream was about becoming the fullest person you can be, not about getting rich.",
+        "body": [
+          "Adams described a country where life is meant to be more rewarding for every person, with opportunity depending on ability or achievement.",
+          "He said it was not merely a dream of cars and high wages. It was about each person developing their abilities to the full and being recognized for who they are, whatever their birth or position.",
+          "Britannica adds that he warned against unchecked capitalism and a fixation on possessions."
+        ],
+        "glossary": [
+          {
+            "term": "materialism",
+            "definition": "Treating the acquisition of possessions and wealth as the main goal of life."
+          },
+          {
+            "term": "self-realization",
+            "definition": "Developing one's own abilities as fully as possible."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 422 (study question 10, which reproduces Adams 1931: 317)"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "American Dream",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/American-Dream",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "James Truslow Adams",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/biography/James-Truslow-Adams",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "critique",
+        "title": "The dream under critique",
+        "keyStatement": "Critics read the dream as a success ideology that can hide structural inequality.",
+        "body": [
+          "Paul follows the self-made man, the figure closest to the dream, through works that question it. Arthur Miller's Death of a Salesman (1949) shows a man whose attempts at self-making fail in a culture of mass production and consumption.",
+          "Lauren Berlant calls the promise of success and upward mobility \"cruel optimism\": alluring, yet out of reach for most people.",
+          "Paul also reads the film The Pursuit of Happyness (2006) as celebrating individual effort and treating one exceptional rise as if it were the rule, without engaging social obstacles."
+        ],
+        "glossary": [
+          {
+            "term": "cruel optimism",
+            "definition": "Berlant's term for attachment to a hopeful ideal, such as upward mobility, that is attractive yet unattainable for most people."
+          },
+          {
+            "term": "self-made man",
+            "definition": "A figure who rises through his own effort; a central story of the American success myth."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "pp. 384-385"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 395"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 403"
+          }
+        ]
+      },
+      {
+        "id": "open-questions",
+        "title": "What is still open",
+        "keyStatement": "Whether lived reality matches the dream is a separate, empirical question.",
+        "body": [
+          "Claims about social mobility today need data from economic and sociological research. No vetted source has been added for them yet. [open]"
+        ],
+        "glossary": [],
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "cultural-hegemony",
+    "title": "Cultural Hegemony (Gramsci)",
+    "era": {
+      "label": "1929 to present",
+      "start": 1929,
+      "end": 2026
+    },
+    "keyTerms": [
+      "hegemony",
+      "egemonia",
+      "common sense",
+      "consent",
+      "master-narrative"
+    ],
+    "debateIds": [
+      "hegemony-consent-force"
+    ],
+    "sections": [
+      {
+        "id": "concept",
+        "title": "Hegemony as leadership and domination",
+        "keyStatement": "Gramsci used the Italian word egemonia for rule that works through leadership as well as domination.",
+        "body": [
+          "Hegemony is the central concept of the Prison Notebooks, which Gramsci wrote while held in prison under Mussolini's regime.",
+          "The Italian term carries two senses at once: leading and dominating. Gramsci used it for a process of \"intellectual and moral leadership\" through which a ruling class secures its place across society."
+        ],
+        "glossary": [
+          {
+            "term": "egemonia",
+            "definition": "Gramsci's Italian word for hegemony, which means both leadership and domination."
+          },
+          {
+            "term": "Prison Notebooks",
+            "definition": "Gramsci's notebooks, written in prison, in which he develops the idea of hegemony."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Stanford Encyclopedia of Philosophy",
+            "title": "Antonio Gramsci",
+            "year": "2025",
+            "pages": "entry text, Spring 2025 edition",
+            "url": "https://plato.stanford.edu/entries/gramsci/",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "consent",
+        "title": "Consent before force",
+        "keyStatement": "In advanced capitalist societies, Gramsci argued, rule rests mainly on consent, with force kept in reserve.",
+        "body": [
+          "On this reading, class rule in advanced capitalist societies lasts mostly because people go along with it, not because they are compelled.",
+          "Force does not vanish. It stays available as a backstop."
+        ],
+        "glossary": [
+          {
+            "term": "consent",
+            "definition": "Willing acceptance of an existing order, as opposed to being compelled to obey."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Hegemony",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/hegemony",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "common-sense",
+        "title": "Common sense and the status quo",
+        "keyStatement": "Ideas that serve the powerful can start to feel like plain common sense.",
+        "body": [
+          "Britannica reads the Notebooks as an analysis of how capitalist ideas come to be accepted as common sense, which keeps the existing order in place.",
+          "Oxford Reference adds that education and other cultural channels help produce working-class consent to the dominant ideology."
+        ],
+        "glossary": [
+          {
+            "term": "common sense",
+            "definition": "In Gramsci's analysis, widely shared assumptions that feel natural and thereby protect the status quo."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Encyclopaedia Britannica",
+            "title": "Prison Notebooks",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.britannica.com/topic/Prison-Notebooks",
+            "retrieved": "2026-12-11"
+          },
+          {
+            "author": "Oxford Reference",
+            "title": "Gramsci, Antonio",
+            "year": "n.d.",
+            "pages": "entry e-717",
+            "url": "https://www.oxfordreference.com/display/10.1093/acref/9780195123715.001.0001/acref-9780195123715-e-717",
+            "retrieved": "2026-12-11"
+          }
+        ]
+      },
+      {
+        "id": "american-studies",
+        "title": "Hegemony in American Studies",
+        "keyStatement": "Campbell and Kean use hegemony to explain how power works in a culture that sees itself as free.",
+        "body": [
+          "Campbell and Kean describe hegemony as a dominant class leading a society by shaping its values and ideas, so that other classes appear to back them.",
+          "Opposition is not simply silenced. It is absorbed and given a defined place inside the dominant story, a master-narrative that selects some perspectives and leaves others out.",
+          "Paul shows the pattern in American Studies itself: in the early Cold War era, American exceptionalism worked as a hegemonic construct. Later scholarship challenged it by recovering perspectives the national story had excluded."
+        ],
+        "glossary": [
+          {
+            "term": "master-narrative",
+            "definition": "The grand story a dominant group tells to justify its actions, built by selecting some perspectives and excluding others."
+          },
+          {
+            "term": "counter-hegemonic",
+            "definition": "Challenging a dominant order of ideas, for example by bringing back excluded voices."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture",
+            "year": "2005",
+            "pages": "p. 14"
+          },
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "pp. 17, 21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "contemporary-culture-global-mediasphere",
+    "title": "Contemporary Culture, Cultural Studies and the Global Mediasphere",
+    "era": {
+      "label": "Contemporary era",
+      "start": 1991,
+      "end": 2026
+    },
+    "keyTerms": [
+      "culture",
+      "cultural studies",
+      "essentialism",
+      "heteroglossia",
+      "globalization",
+      "global village"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "culture-contested",
+        "title": "Culture is a contested word",
+        "keyStatement": "There is no single agreed meaning of \"culture\"; scholars work with several competing pictures of it.",
+        "body": [
+          "Philosophers who write about culture in politics call the concept overbroad and ambiguous. The word can name a whole way of life shared by a nation or religious community, but also a small scene such as a group of football fans, and one person belongs to several cultures at once.",
+          "The Stanford Encyclopedia of Philosophy sorts the main definitions into four: culture as an encompassing group, as a social formation, as dialogue or narrative, and as identity. In the first picture, a culture shapes nearly every part of life and supplies the background against which members choose among options.",
+          "Critics call that first picture essentialist: it treats a few traits as defining the culture and expects every member to share them. Later definitions try to avoid this problem."
+        ],
+        "glossary": [
+          {
+            "term": "essentialism",
+            "definition": "Treating a few key traits as defining a group and assuming every member shares them."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Patti Tamara Lenard",
+            "title": "Culture (Stanford Encyclopedia of Philosophy)",
+            "year": "2020",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/culture/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "cs-approach",
+        "title": "What cultural studies asks about culture",
+        "keyStatement": "Campbell and Kean treat culture as a contested field of competing voices, not a single national story.",
+        "body": [
+          "In the introduction to American Cultural Studies, Campbell and Kean describe culture as a set of dynamic, contested ideological forces and interpretations. They argue that a national myth cannot simply be corrected by setting a \"truth\" against it (p. 9).",
+          "They draw on Roland Barthes: myths make historical and changeable things look natural and eternal by stripping away their politics. This is why they treat myths as ideological (p. 9).",
+          "They also borrow Mikhail Bakhtin's idea that language and culture hold many voices at once. The question then becomes whose voice is normally heard and how that voice frames society. They link this to an interdisciplinary method (p. 11)."
+        ],
+        "glossary": [
+          {
+            "term": "heteroglossia",
+            "definition": "Bakhtin's term for the many-voiced, internally contradictory character of language and culture."
+          },
+          {
+            "term": "ideology",
+            "definition": "Modes of feeling, valuing, perceiving and believing in everyday life that connect people to wider structures of power (Campbell and Kean, p. 9)."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 8-11"
+          }
+        ]
+      },
+      {
+        "id": "global-media",
+        "title": "Culture in a global media world",
+        "keyStatement": "Globalization is a disputed idea, and media technology is one of its most visible parts.",
+        "body": [
+          "In everyday speech, \"globalization\" can mean free-market policy, Westernization or Americanization, a liberal world order, new information technology, or one unified world community. Most social theorists, according to the Stanford Encyclopedia, mean something narrower: changes in how space and time shape social life, as distance is increasingly measured in the time needed to connect places.",
+          "Campbell and Kean show how media technology was imagined in the 1990s. The April 1995 European launch of Wired magazine used the 18th-century radical Tom Paine as a patron saint of cyberspace (p. 263). William Gibson's novel Neuromancer (1984) pictures a world saturated with media and linked into a McLuhanesque \"global village\" (p. 272).",
+          "[open] Media after the 1990s (social media, streaming) is not covered by the sources read so far."
+        ],
+        "glossary": [
+          {
+            "term": "global village",
+            "definition": "Marshall McLuhan's phrase for a world drawn together by electronic media; used in Campbell and Kean, p. 272."
+          }
+        ],
+        "sources": [
+          {
+            "author": "William E. Scheuerman",
+            "title": "Globalization (Stanford Encyclopedia of Philosophy)",
+            "year": "2002, rev. 2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/globalization/",
+            "retrieved": "2026-12-14"
+          },
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 263, 272"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "social-theory-foundations",
+    "title": "Social Theory and the Foundations of Cultural Studies",
+    "era": {
+      "label": "Modern era to present",
+      "start": 1800,
+      "end": 2026
+    },
+    "keyTerms": [
+      "social theory",
+      "critical theory",
+      "phenomenology",
+      "lived experience"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "critical-theory-aim",
+        "title": "Critical Theory: social analysis that aims at change",
+        "keyStatement": "Critical Theory ties the analysis of society to a critique and a hope for transformation.",
+        "body": [
+          "The Stanford Encyclopedia defines critical theory as a family of theories that criticize and aim to transform society by combining normative perspectives with empirical analysis of conflicts, contradictions and tendencies.",
+          "In the narrow sense, \"Critical Theory\" means the Frankfurt School, a Western European Marxist tradition that began in the 1930s at the Institute for Social Research in Frankfurt. The same entry treats mass culture as an object of this critique (see the topic on Marxism and cultural ideology)."
+        ],
+        "glossary": [
+          {
+            "term": "critical theory",
+            "definition": "Social theory that analyzes society in order to criticize and change it."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Robin Celikates and Jeffrey Flynn",
+            "title": "Critical Theory (Frankfurt School) (Stanford Encyclopedia of Philosophy)",
+            "year": "2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/critical-theory/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "phenomenology",
+        "title": "Phenomenology: starting from lived experience",
+        "keyStatement": "Phenomenology begins with how the world is experienced, before any objective description.",
+        "body": [
+          "Maurice Merleau-Ponty argued that the basic philosophical act is to return to \"the lived world beneath the objective world\". This phrase is quoted in the Stanford Encyclopedia entry.",
+          "On his account, treating perception and the body only in objective terms hides our reliance on perception and ends in dualism, solipsism and skepticism. [open] How phenomenology was taken up in cultural studies is not yet sourced."
+        ],
+        "glossary": [
+          {
+            "term": "phenomenology",
+            "definition": "The study of experience as it is lived, before it is explained in objective terms."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Ted Toadvine",
+            "title": "Maurice Merleau-Ponty (Stanford Encyclopedia of Philosophy)",
+            "year": "2016, rev. 2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "open-points",
+        "title": "Open points",
+        "keyStatement": "Two foundations in the source outline are not yet covered.",
+        "body": [
+          "[open] Culture and society as a theme of classical sociology: no source read yet.",
+          "[open] Cultural anthropology as a foundation of cultural studies: no source read yet."
+        ],
+        "sources": []
+      }
+    ]
+  },
+  {
+    "id": "marxism-cultural-ideology",
+    "title": "Marxism and the Formation of Cultural Ideology",
+    "era": {
+      "label": "Modern era to present",
+      "start": 1800,
+      "end": 2026
+    },
+    "keyTerms": [
+      "base and superstructure",
+      "ideology",
+      "culture industry",
+      "interpellation",
+      "Frankfurt School"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "base-superstructure",
+        "title": "Marx: economy, institutions and ideas",
+        "keyStatement": "In one influential reading, Marx explains a society's institutions and ideas by its economic structure.",
+        "body": [
+          "The Stanford Encyclopedia presents G. A. Cohen's reading of Marx. The economic structure is explained by the level of development of the productive forces. The political and legal superstructure is explained by the economic structure.",
+          "Ideology, meaning religious, artistic, moral and philosophical beliefs, is also explained by the economic structure, although Cohen gives this less emphasis. Epochal change comes when an economic structure holds back the productive forces and is replaced."
+        ],
+        "glossary": [
+          {
+            "term": "superstructure",
+            "definition": "In this model, the political and legal institutions that rest on an economic base."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Jonathan Wolff and David Leopold",
+            "title": "Karl Marx (Stanford Encyclopedia of Philosophy)",
+            "year": "2003, rev. 2025",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/marx/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "ideology-concept",
+        "title": "What \"ideology\" means",
+        "keyStatement": "The word covers worldviews, legitimating discourses, group identity and false beliefs that support illegitimate power.",
+        "body": [
+          "William Clare Roberts notes that uses of \"ideology\" diverge so far that it is doubtful the term has one concept. It may mean a worldview, a legitimating discourse, a partisan doctrine, culture, false beliefs that help illegitimate power, or mystification. It can be pejorative or purely descriptive.",
+          "Nearly all current uses concern partiality (bias, often unconscious), partisanship (adherence to a cause), or both. Campbell and Kean use a broad everyday definition: ideology is the set of feelings, values, perceptions and beliefs that tie daily life to structures of social power (p. 9)."
+        ],
+        "glossary": [
+          {
+            "term": "ideology",
+            "definition": "A contested term for beliefs and cultural forms that bear on power, group interests and legitimacy."
+          }
+        ],
+        "sources": [
+          {
+            "author": "William Clare Roberts",
+            "title": "Ideology (Stanford Encyclopedia of Philosophy)",
+            "year": "2025",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/ideology/",
+            "retrieved": "2026-12-14"
+          },
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 9"
+          }
+        ]
+      },
+      {
+        "id": "culture-industry",
+        "title": "The Frankfurt School and the culture industry",
+        "keyStatement": "Horkheimer and Adorno argued that mass culture is manufactured, not made by the masses.",
+        "body": [
+          "In Dialectic of Enlightenment (circulated 1944, published 1947) Horkheimer and Adorno introduced the term \"culture industry\". They stressed that mass culture is not spontaneously produced by the masses but made with standardized, profit-oriented industrial methods.",
+          "On this view culture loses its relative autonomy and becomes a commodity. Entertainment replaces experience, dulls critical thought and reconciles audiences to the status quo. The book analyzes fascist Germany and the United States, focusing mainly on the latter."
+        ],
+        "glossary": [
+          {
+            "term": "culture industry",
+            "definition": "Horkheimer and Adorno's term for mass culture produced like industrial goods."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Robin Celikates and Jeffrey Flynn",
+            "title": "Critical Theory (Frankfurt School) (Stanford Encyclopedia of Philosophy)",
+            "year": "2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/critical-theory/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "althusser",
+        "title": "Althusser: ideology that makes subjects",
+        "keyStatement": "For Althusser, institutions teach people to see their social position as natural.",
+        "body": [
+          "In \"Ideology and Ideological State Apparatuses\" (1970), Louis Althusser argued that states keep control by reproducing subjects who believe their place in society is natural.",
+          "Institutions such as the family, schools and church give people categories in which to recognize themselves. A person who recognizes themselves in these categories has been \"hailed\" or \"interpellated\".",
+          "[open] Walter Benjamin on mechanical reproduction is not yet covered. Gramsci's hegemony has its own topic in this app."
+        ],
+        "glossary": [
+          {
+            "term": "interpellation",
+            "definition": "Althusser's term for the moment a person recognizes themselves as the subject an institution addresses."
+          }
+        ],
+        "sources": [
+          {
+            "author": "William Lewis",
+            "title": "Louis Althusser (Stanford Encyclopedia of Philosophy)",
+            "year": "2009, rev. 2022",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/althusser/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "british-to-international-cultural-studies",
+    "title": "From British Cultural Studies to International Cultural Studies",
+    "era": {
+      "label": "Postwar to present",
+      "start": 1945,
+      "end": 2026
+    },
+    "keyTerms": [
+      "Birmingham Centre",
+      "Stuart Hall",
+      "Richard Hoggart",
+      "encoding and decoding",
+      "Americanization"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "birmingham-centre",
+        "title": "The Birmingham Centre (CCCS)",
+        "keyStatement": "British cultural studies has its institutional origin in the Centre for Contemporary Cultural Studies, founded in 1964.",
+        "body": [
+          "The University of Birmingham describes the Centre for Contemporary Cultural Studies as Richard Hoggart's new venture, partly funded by Penguin. It committed itself to studying everyday forms of popular culture with the tools of literary scholarship.",
+          "Stuart Hall was appointed to the Centre in 1964 and took over as director from Hoggart in 1972. He moved to the Open University in 1979. Birmingham reports that for Hall cultural studies was never a discipline in itself but a field of enquiry for understanding the broader structures that shape everyday life."
+        ],
+        "glossary": [
+          {
+            "term": "CCCS",
+            "definition": "Centre for Contemporary Cultural Studies, University of Birmingham, founded 1964."
+          }
+        ],
+        "sources": [
+          {
+            "author": "University of Birmingham",
+            "title": "Stuart Hall",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.birmingham.ac.uk/research/perspective/stuart-hall-hilton-and-connell",
+            "retrieved": "2026-12-14"
+          },
+          {
+            "author": "University of Birmingham",
+            "title": "Why the work of Professor Stuart Hall still matters today",
+            "year": "2023",
+            "pages": "online entry",
+            "url": "https://www.birmingham.ac.uk/news/2023/why-the-work-of-professor-stuart-hall-still-matters-today",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "collective-work",
+        "title": "How the Centre worked",
+        "keyStatement": "The Centre became known for collaborative research on subcultures, media and race.",
+        "body": [
+          "According to Birmingham, the Centre's reputation in the 1970s rested on co-written books and working papers: Resistance Through Rituals (subcultures), Policing the Crisis (race and the law) and Culture, Media, Language (theory).",
+          "Hall's own best-known work from this period includes the analysis of how media meanings are encoded and decoded. Birmingham notes that he never published a single-author monograph. Inspired by 1968 and by Gramsci, he looked for working practices that broke down hierarchies between teachers and students."
+        ],
+        "glossary": [
+          {
+            "term": "encoding and decoding",
+            "definition": "Hall's pair of terms for how media meanings are transmitted and received."
+          }
+        ],
+        "sources": [
+          {
+            "author": "University of Birmingham",
+            "title": "Stuart Hall",
+            "year": "n.d.",
+            "pages": "online entry",
+            "url": "https://www.birmingham.ac.uk/research/perspective/stuart-hall-hilton-and-connell",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "transatlantic",
+        "title": "Britain and America: a transatlantic view",
+        "keyStatement": "British critics worried about American culture, yet some British groups drew strength from it.",
+        "body": [
+          "Campbell and Kean note that after 1945 some cultural critics on the Left worried that American goods and values would promote a shallow consumerism at the expense of working-class solidarity. Richard Hoggart's The Uses of Literacy (1957) described a \"shiny barbarism\" tied to imported American culture (p. 257).",
+          "They also report the opposite pattern. Paul Gilroy has shown that American culture gave black minorities in Britain sources of solidarity, pleasure and organizing, and, citing Oliver, they note that jazz had become a symbol of black creative spirit and of revolt in postwar Britain (p. 258).",
+          "[open] How British cultural studies spread to other countries (the \"internationalization\" in the source outline) is not yet covered."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 257-258"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "structuralism-to-poststructuralism",
+    "title": "Language and Culture: From Structuralism to Poststructuralism",
+    "era": {
+      "label": "Twentieth century",
+      "start": 1900,
+      "end": 2000
+    },
+    "keyTerms": [
+      "myth",
+      "semiology",
+      "poststructuralism",
+      "différance",
+      "discourse"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "barthes-myth",
+        "title": "Barthes: myth as depoliticised speech",
+        "keyStatement": "Barthes treats myth as a way of making history look natural.",
+        "body": [
+          "Campbell and Kean summarize Roland Barthes: myths change the past by giving the shifting, complex processes of history an appearance of something natural and eternal. Myth empties speech of politics until only what \"goes without saying\" remains (p. 9).",
+          "Because of this, they read myths as ideological. They are concerned with how images of the world are conveyed and reinforced through texts and practices (p. 9)."
+        ],
+        "glossary": [
+          {
+            "term": "myth (Barthes)",
+            "definition": "A form of speech that presents historical, political choices as natural and self-evident."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 9"
+          }
+        ]
+      },
+      {
+        "id": "poststructuralism",
+        "title": "Poststructuralism: no single center of meaning",
+        "keyStatement": "Poststructuralist thought treats texts as open and plural rather than fixed.",
+        "body": [
+          "Campbell and Kean report that poststructuralist thinking sees texts as open and plural, with an endless play of signifiers that cannot be fixed to one center or meaning (p. 11).",
+          "The Stanford Encyclopedia notes that the French thinkers associated with postmodernism worked with concepts from the structuralist revolution in Paris in the 1950s and early 1960s, including structuralist readings of Marx and Freud.",
+          "Jacques Derrida's idea of contamination follows the same logic: a pair of opposites made of two pure poles with a clean dividing line never exists."
+        ],
+        "glossary": [
+          {
+            "term": "différance",
+            "definition": "Derrida's term for the relation in which repeatability is built into what is unique, without the two becoming the same."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 11"
+          },
+          {
+            "author": "Gary Aylesworth",
+            "title": "Postmodernism (Stanford Encyclopedia of Philosophy)",
+            "year": "2005, rev. 2015",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/postmodernism/",
+            "retrieved": "2026-12-14"
+          },
+          {
+            "author": "Leonard Lawlor",
+            "title": "Jacques Derrida (Stanford Encyclopedia of Philosophy)",
+            "year": "2006, rev. 2021",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/derrida/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "foucault-discourse",
+        "title": "Foucault: discourse makes categories look natural",
+        "keyStatement": "Discourses that claim scientific truth help create the categories they describe.",
+        "body": [
+          "In the Stanford Encyclopedia account of The History of Sexuality, Foucault shows how categories were explained in discourses claiming scientific truth. That explanation helped constitute the categories so that people took them to be natural.",
+          "The entry says this idea strongly influenced feminist philosophers and queer theorists. Judith Butler's Gender Trouble uses it to argue that supposedly scientific ideas of sex work as norms that define what counts as a \"normal\" man or woman.",
+          "[open] Saussure, Lacan, and Deleuze and Guattari are not yet covered."
+        ],
+        "glossary": [
+          {
+            "term": "discourse",
+            "definition": "A body of statements and practices that produces what counts as knowledge about a subject."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Gary Gutting and Johanna Oksala",
+            "title": "Michel Foucault (Stanford Encyclopedia of Philosophy)",
+            "year": "2003, rev. 2026",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/foucault/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "feminism-femininity-to-fragmentation",
+    "title": "Feminism: From Femininity to Fragmentation",
+    "era": {
+      "label": "Modern era to present",
+      "start": 1800,
+      "end": 2026
+    },
+    "keyTerms": [
+      "sex and gender",
+      "patriarchy",
+      "interlocking oppression",
+      "difference"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "sex-gender",
+        "title": "Sex and gender as feminist questions",
+        "keyStatement": "Feminists distinguish sex from gender, and this distinction is itself debated.",
+        "body": [
+          "Mari Mikkola's Stanford entry starts from the idea that feminism is the movement to end women's oppression. \"Woman\" can then be read as a sex term (human females) or, as many feminists have understood it, as a gender term that depends on social and cultural factors such as social position.",
+          "The distinction has produced a long debate. Central questions include what it means for gender to differ from sex, how gender depends on social or cultural factors, and what it means to be gendered woman, man or genderqueer."
+        ],
+        "glossary": [
+          {
+            "term": "gender",
+            "definition": "In many feminist accounts, a social and cultural category distinct from biological sex."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Mari Mikkola",
+            "title": "Feminist Perspectives on Sex and Gender (Stanford Encyclopedia of Philosophy)",
+            "year": "2008, rev. 2022",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/feminism-gender/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "gender-in-america",
+        "title": "Gender and power in American culture",
+        "keyStatement": "Campbell and Kean use the 1893 Columbian Exposition to show how gender and power intersect.",
+        "body": [
+          "At the 1893 Exposition, a separate women's building stood between the official Court of Honor and the amusement zone of the Midway. Campbell and Kean read this as a sign of women's position: honored as guardians of virtue and the home, yet treated as possessions and objects of the male gaze (p. 183).",
+          "The debate over whether women should be integrated into the main exhibition or have a separate building raised arguments about gender, power and identity that persisted through the twentieth century (p. 183)."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 183"
+          }
+        ]
+      },
+      {
+        "id": "fragmentation",
+        "title": "Difference and interlocking oppression",
+        "keyStatement": "Opening gender studies to difference led to analyses of several oppressions at once.",
+        "body": [
+          "Campbell and Kean describe how bringing difference into gender studies made sexuality a key factor in how identity is built. There is no single \"normal\" sexuality, only a diversity of sexualities (p. 198).",
+          "They quote a radical group that saw racial, sexual, heterosexual and class oppression as interlocking systems that need an integrated analysis (p. 198).",
+          "[open] Poststructuralism and feminism, women's magazines and the female body are not yet covered."
+        ],
+        "glossary": [
+          {
+            "term": "interlocking oppressions",
+            "definition": "The view that race, gender, sexuality and class form connected systems of domination."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 198"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "postmodernism-and-beyond",
+    "title": "Postmodernism and Beyond",
+    "era": {
+      "label": "Postwar to present",
+      "start": 1945,
+      "end": 2026
+    },
+    "keyTerms": [
+      "postmodernism",
+      "metanarrative",
+      "simulacrum",
+      "hyperreality",
+      "differend"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "what-postmodernism",
+        "title": "What is postmodernism?",
+        "keyStatement": "Postmodernism is hard to define; it names a set of critical practices that destabilize fixed ideas.",
+        "body": [
+          "Gary Aylesworth begins his Stanford entry with the claim that postmodernism is indefinable. It can be described as critical, strategic and rhetorical practices that use concepts such as difference, repetition, the trace, the simulacrum and hyperreality to unsettle ideas of presence, identity, historical progress, epistemic certainty and a single meaning.",
+          "The term entered philosophy in 1979 with Jean-François Lyotard's The Postmodern Condition."
+        ],
+        "glossary": [
+          {
+            "term": "postmodernism",
+            "definition": "A cluster of critical practices that question fixed meaning, identity and progress."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Gary Aylesworth",
+            "title": "Postmodernism (Stanford Encyclopedia of Philosophy)",
+            "year": "2005, rev. 2015",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/postmodernism/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "lyotard",
+        "title": "Lyotard: the end of grand narratives",
+        "keyStatement": "Lyotard defines the postmodern as \"incredulity toward metanarratives\".",
+        "body": [
+          "In The Postmodern Condition Lyotard defines the postmodern as \"incredulity toward metanarratives\" (quoted in the Stanford entry). Modern science, he says, legitimates itself by appealing to a grand narrative such as the emancipation of the rational subject or the creation of wealth.",
+          "When those narratives lose credibility, what remains are small, regional narratives at odds with each other. In The Differend, Lyotard asks what happens when two parties speak in genres that cannot be translated into each other."
+        ],
+        "glossary": [
+          {
+            "term": "metanarrative",
+            "definition": "A large story, such as progress or emancipation, that claims to explain and legitimate knowledge."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Peter Gratton",
+            "title": "Jean François Lyotard (Stanford Encyclopedia of Philosophy)",
+            "year": "2018",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/lyotard/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "baudrillard",
+        "title": "Baudrillard: simulation and hyperreality",
+        "keyStatement": "Baudrillard argues that in media society images refer only to other images.",
+        "body": [
+          "Douglas Kellner reports Baudrillard's claim that in the media and consumer society people are caught in a play of images and simulacra that have less and less relation to an external reality.",
+          "The hyperreal covers media simulations, theme parks, malls and screens, which become more intense than everyday life and shape thought and behavior. Kellner presents this as one reading among several of a difficult thinker."
+        ],
+        "glossary": [
+          {
+            "term": "hyperreality",
+            "definition": "Baudrillard's term for simulated experiences felt as more real than everyday reality."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Douglas Kellner",
+            "title": "Jean Baudrillard (Stanford Encyclopedia of Philosophy)",
+            "year": "2005, rev. 2019",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/baudrillard/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "postmodern-city",
+        "title": "The postmodern city",
+        "keyStatement": "Campbell and Kean describe the American city as a \"republic of voices\".",
+        "body": [
+          "Campbell and Kean connect the fragmented postmodern city to pluralism: the idea, cited from David Harvey, that every group has the right to speak in its own voice and to have it accepted as legitimate (p. 176).",
+          "They also note that the phrase \"grand narrative\" comes from Lyotard, who argues that in the postmodern world no grand, totalizing theory explains things for us (p. 179, note 7)."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 173, 176, 179"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "popular-consumption-youth-culture",
+    "title": "Popular Consumption and Youth Culture",
+    "era": {
+      "label": "Postwar to present",
+      "start": 1945,
+      "end": 2026
+    },
+    "keyTerms": [
+      "mass culture",
+      "consumption",
+      "youth",
+      "Americanization"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "mass-culture-critique",
+        "title": "An early critique of popular consumption",
+        "keyStatement": "The Frankfurt School saw mass entertainment as a tool of conformity.",
+        "body": [
+          "Horkheimer and Adorno held that the culture industry replaces experience with entertainment. In their view this dulls the audience's critical thinking and reconciles people to the status quo.",
+          "[open] Later audience research (David Morley) and the work of Pierre Bourdieu and Michel de Certeau on consumption are not yet covered."
+        ],
+        "sources": [
+          {
+            "author": "Robin Celikates and Jeffrey Flynn",
+            "title": "Critical Theory (Frankfurt School) (Stanford Encyclopedia of Philosophy)",
+            "year": "2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/critical-theory/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "youth-constructed",
+        "title": "Youth as a constructed category",
+        "keyStatement": "Campbell and Kean treat \"youth\" as built from many discourses, not a natural group.",
+        "body": [
+          "They describe youth as a complex, differentiated \"conjunction point\" of discourses shaped by race, class, power, gender and sexuality (p. 208).",
+          "They add that youth is a site where past and future meet, with personal anxieties and a pressing need for social self-definition. The chapter does not claim to survey all views of youth (p. 208)."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "p. 208"
+          }
+        ]
+      },
+      {
+        "id": "consumption-threat-resource",
+        "title": "Consumption: threat or resource?",
+        "keyStatement": "Imported American goods and music were seen as a danger and as a source of solidarity.",
+        "body": [
+          "After 1945 some British critics feared American goods would weaken working-class solidarity through shallow consumerism (p. 257).",
+          "Others took up American cultural forms for their own ends. Jazz, for instance, became a symbol of revolt, and African American culture gave black Britons raw material for cultural and political organizing (p. 258)."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 257-258"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-body",
+    "title": "The Body",
+    "era": {
+      "label": "Modern era to present",
+      "start": 1800,
+      "end": 2026
+    },
+    "keyTerms": [
+      "body",
+      "mind-body dualism",
+      "biopower",
+      "lived body",
+      "corporeality"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "body-mind-gender",
+        "title": "The body in feminist theory",
+        "keyStatement": "Feminists challenge the old split between rational mind and bodily nature.",
+        "body": [
+          "Kathleen Lennon and Clara Fischer note that western philosophy long treated the body as one biological object among others and as an instrument to be directed. The mind-body opposition was also tied to an opposition between male and female.",
+          "The same enmeshment in the body was attributed to colonized people and lower classes. Feminist theorists therefore work with critical race and disability theorists. They quote Elizabeth Grosz: women were seen as \"more biological, more corporeal, and more natural\" than men."
+        ],
+        "glossary": [
+          {
+            "term": "corporeality",
+            "definition": "The condition of having and being a body."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Kathleen Lennon and Clara Fischer",
+            "title": "Feminist Perspectives on the Body (Stanford Encyclopedia of Philosophy)",
+            "year": "2010, rev. 2024",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/feminist-body/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "biopower",
+        "title": "Foucault: power over life",
+        "keyStatement": "Foucault describes a modern power that manages life itself.",
+        "body": [
+          "Foucault contrasts sovereign power, historically based on the right to kill and exercised by taking things away, with biopower. Since the seventeenth century, he argues, power has increasingly administered, optimized and multiplied life, subjecting it to precise controls.",
+          "This idea first appears at the end of The History of Sexuality, volume 1 (1976)."
+        ],
+        "glossary": [
+          {
+            "term": "biopower",
+            "definition": "Power that manages and regulates life, for example population, health and sexuality."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Gary Gutting and Johanna Oksala",
+            "title": "Michel Foucault (Stanford Encyclopedia of Philosophy)",
+            "year": "2003, rev. 2026",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/foucault/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "lived-body",
+        "title": "The lived body",
+        "keyStatement": "Merleau-Ponty starts from the body as experienced, not as an object.",
+        "body": [
+          "Merleau-Ponty argues that treating the body and perception as objects hides their dependence on an \"originary faith\" in perception. His alternative is a return to the lived world beneath the objective world.",
+          "[open] Sport, commodification, masculinities and posthuman bodies are not yet covered."
+        ],
+        "sources": [
+          {
+            "author": "Ted Toadvine",
+            "title": "Maurice Merleau-Ponty (Stanford Encyclopedia of Philosophy)",
+            "year": "2016, rev. 2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/merleau-ponty/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "globalization-global-spaces",
+    "title": "Globalization and Global Spaces: Local Transformations",
+    "era": {
+      "label": "Contemporary era",
+      "start": 1991,
+      "end": 2026
+    },
+    "keyTerms": [
+      "globalization",
+      "Americanization",
+      "multiculturalism",
+      "melting pot",
+      "mestizaje"
+    ],
+    "debateIds": [],
+    "sections": [
+      {
+        "id": "what-globalization",
+        "title": "What globalization means",
+        "keyStatement": "The word covers many phenomena and remains politically contested.",
+        "body": [
+          "William Scheuerman lists what \"globalization\" stands for in popular talk: free-market policy, Westernization or Americanization, a global liberal order, rule by global elites, the internet revolution, and a unified world community.",
+          "Many nationalist and populist movements push back against it. Social theory, he says, offers a more precise definition: a change in the spatial and temporal shape of social life, where distance is measured in time."
+        ],
+        "glossary": [
+          {
+            "term": "Americanization",
+            "definition": "The spread of American forms of political, economic and cultural life."
+          }
+        ],
+        "sources": [
+          {
+            "author": "William E. Scheuerman",
+            "title": "Globalization (Stanford Encyclopedia of Philosophy)",
+            "year": "2002, rev. 2023",
+            "pages": "online entry",
+            "url": "https://plato.stanford.edu/entries/globalization/",
+            "retrieved": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "american-culture-abroad",
+        "title": "American culture beyond US borders",
+        "keyStatement": "The United States is felt abroad through the idea of America as well as through force and trade.",
+        "body": [
+          "Campbell and Kean argue that American presence abroad comes not only through military and economic power but also through reflection on the idea of America. They cite Marcus Cunliffe, who sorted the many foreign responses into broad types (p. 256).",
+          "One response saw America as a symbol of cultural and political levelling that endangered educated values (p. 257)."
+        ],
+        "sources": [
+          {
+            "author": "Neil Campbell and Alasdair Kean",
+            "title": "American Cultural Studies: An Introduction to American Culture (Taylor & Francis e-Library edition)",
+            "year": "2005",
+            "pages": "pp. 256-257"
+          }
+        ]
+      },
+      {
+        "id": "multiculturalism",
+        "title": "Alternatives to the melting pot",
+        "keyStatement": "Hybridity became a key idea in debates about American multiculturalism.",
+        "body": [
+          "Heike Paul notes that Native American, Asian American and Mexican American writers offered alternatives to the melting pot. Examples are Gloria Anzaldúa's \"mestizaje\" and Gerald Vizenor's \"crossblood\", which stress hybridity, fluidity and multidimensional identity.",
+          "These models draw on theories of cultural and racial difference that gained ground from the 1960s and shaped public debates on multiculturalism (p. 291)."
+        ],
+        "glossary": [
+          {
+            "term": "mestizaje",
+            "definition": "A term for mixed identity, used by Anzaldúa for hybrid borderland identities."
+          }
+        ],
+        "sources": [
+          {
+            "author": "Heike Paul",
+            "title": "The Myths That Made America: An Introduction to American Studies",
+            "year": "2014",
+            "pages": "p. 291"
+          }
+        ]
+      }
+    ]
+  }
+]
