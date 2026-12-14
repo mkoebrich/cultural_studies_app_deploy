@@ -1,7 +1,0 @@
-[
-  { "id": "colonial", "label": "Colonial era", "start": 1607, "end": 1776 },
-  { "id": "republic", "label": "Republic and industrialization", "start": 1776, "end": 1918 },
-  { "id": "interwar", "label": "Interwar period", "start": 1918, "end": 1939 },
-  { "id": "coldwar", "label": "World War II and Cold War", "start": 1939, "end": 1991 },
-  { "id": "contemporary", "label": "Contemporary era", "start": 1991, "end": 2026 }
-]
