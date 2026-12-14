@@ -1,0 +1,46 @@
+[
+  {
+    "id": "theory",
+    "label": "Theory and method"
+  },
+  {
+    "id": "language",
+    "label": "Language and signs"
+  },
+  {
+    "id": "media",
+    "label": "Media and popular culture"
+  },
+  {
+    "id": "identity",
+    "label": "Identity, gender and the body"
+  },
+  {
+    "id": "race",
+    "label": "Race, ethnicity and immigration"
+  },
+  {
+    "id": "politics",
+    "label": "Politics, nation and power"
+  },
+  {
+    "id": "religion",
+    "label": "Religion"
+  },
+  {
+    "id": "history",
+    "label": "History, myth and memory"
+  },
+  {
+    "id": "space",
+    "label": "Space, regions and cities"
+  },
+  {
+    "id": "arts",
+    "label": "Literature, arts and music"
+  },
+  {
+    "id": "war",
+    "label": "War and the Cold War"
+  }
+]
